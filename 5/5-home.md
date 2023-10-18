@@ -21,5 +21,10 @@ Sub-Sections:
   - A region of "code" that can not be entered by more than 1 process at a time.
 - Race Condition
   - When a system/processes behavior is dependent on the timing of uncontrollable events.
-
+- Sections
+  1. Entry
+  2. Critical
+  3. Exit
+  4. Remainder
+  <!-- Thanks sy! https://docs.google.com/presentation/d/1M7gvz3NQhUxUgm-X_k4ESh2cvnYNeB8eV8Hu3cDTQuw/edit#slide=id.g28fcd5ccef5_0_21 -->
 
