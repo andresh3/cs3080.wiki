@@ -1,4 +1,4 @@
-[Home Page](home.md)
+[Home Page](/)
 
 Chapters:
 
