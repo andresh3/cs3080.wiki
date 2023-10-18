@@ -8,14 +8,14 @@ Each chapter will have a main "overview" page that provides a **brief** summary 
 
 Notes:
 
-6. [Synchronization](6-main)
+5. [Synchronization](5-main)
    - ~~[Notes 10/16](10-16)~~ Not Available
    - [Notes 10/18](10-18) Semiphores
    - ~~[Notes 10/20](10-20)~~ Not Available Yet
    - Chapter Summaries:
-   - [6.1 Introduction](6-1)
-   - [6.2 Critical Section](6-2)
-   - [6.3 Peterson's Solution](6-3)
-   - [6.4 Hardware Support](6-4)
-   - [6.5 Semiphors](6-5)
+   - [5.1 Introduction](5-1)
+   - [5.2 Critical Section](5-2)
+   - [5.3 Peterson's Solution](5-3)
+   - [5.4 Hardware Support](5-4)
+   - [5.5 Semiphors](5-5)
 
