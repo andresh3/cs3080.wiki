@@ -8,7 +8,7 @@ Each chapter will have a main "overview" page that provides a **brief** summary 
 
 Notes:
 
-6. [Synchronization](6/main.md)
+6. [Synchronization](6/main)
    - [Notes 10/16]()
    - [Notes 10/19]()
    - [Notes 10/20]()
