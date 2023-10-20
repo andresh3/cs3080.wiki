@@ -12,6 +12,9 @@ Sub-Sections:
 4. [Hardware Support](5-4) How hardware and low-level implementation, specifically "atomic" instructions.
 5. [Semiphors](5-5) Use of mutex and semaphores to solve the problem at a slightly higher level.
 
+Homework Pointers and Notes:
+1. [HW6 Notes](hw6.md)
+
 ## Key Concepts - 
 
 
