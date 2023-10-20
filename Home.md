@@ -10,8 +10,8 @@ Notes:
 
 5. [Synchronization](5-main)
    - ~~[Notes 10/16](10-16)~~ Not Available
-   - [Notes 10/18](10-18) Semiphores
-   - ~~[Notes 10/20](10-20)~~ Not Available Yet
+   - [Notes 10/18](10-18n) Semiphores
+   - [Notes 10/20](10-20n) Semiphore CPP implementation
    - Chapter Summaries:
    - [5.1 Introduction](5-1)
    - [5.2 Critical Section](5-2)
