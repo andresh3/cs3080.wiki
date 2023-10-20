@@ -18,4 +18,6 @@ Notes:
    - [5.3 Peterson's Solution](5-3)
    - [5.4 Hardware Support](5-4)
    - [5.5 Semiphors](5-5)
+   - HW Notes:
+   - [HW6 Notes](hw6)
 
