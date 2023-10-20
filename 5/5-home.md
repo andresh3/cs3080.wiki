@@ -3,7 +3,7 @@
 Lecture Notes:
 1. ~~[10/16](10-16)~~ (No notes recorded)
 2. [10/18](10-18) Mostly Semaphores, Some Semaphore Content
-3. ~~[10/20](10-20)~~ POSIX Semaphor Implementation
+3. [10/20](10-20) POSIX Semaphor Implementation
 
 Sub-Sections:
 1. [Background/Intro](5-1) Introduces the fundemental "problem" w/ synchronizing processe.
