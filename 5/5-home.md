@@ -4,6 +4,7 @@ Lecture Notes:
 1. ~~[10/16](10-16n)~~ (No notes recorded)
 2. [10/18](10-18n) Mostly Semaphores, Some Semaphore Content
 3. [10/20](10-20n) POSIX Semaphor Implementation
+4. [10/23](10-23n) More Semiphores
 
 Sub-Sections:
 1. [Background/Intro](5-1) Introduces the fundemental "problem" w/ synchronizing processe.
