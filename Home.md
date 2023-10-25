@@ -10,14 +10,22 @@ Notes:
 
 5. [Synchronization](5-main)
    - ~~[Notes 10/16](10-16)~~ Not Available
-   - [Notes 10/18](10-18n) Semiphores
-   - [Notes 10/20](10-20n) Semiphore CPP implementation
+   - [Notes 10/18](10-18n) Semaphores
+   - [Notes 10/20](10-20n) Semaphore CPP implementation
+   - [Notes 10/23](10-23n) More Semaphore
    - Chapter Summaries:
    - [5.1 Introduction](5-1)
    - [5.2 Critical Section](5-2)
    - [5.3 Peterson's Solution](5-3)
    - [5.4 Hardware Support](5-4)
-   - [5.5 Semiphors](5-5)
+   - [5.5 Semaphors](5-5)
    - HW Notes:
    - [HW6 Notes](hw6)
-
+9. [Main Memory](9-home)
+   - [Notes 10/25](10-25n)
+   - Chapter Summaries:
+   - 9.1 Background
+   - 9.2 Contiguous Memory Allocation
+   - 9.3 Paging
+   - 9.4 Structure of the Page Table
+   - 9.5 Swapping
