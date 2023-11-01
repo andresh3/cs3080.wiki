@@ -8,7 +8,7 @@ Each chapter will have a main "overview" page that provides a **brief** summary 
 
 Notes:
 
-5. [Synchronization](5-main)
+* [Chapter 5 Synchronization](5-main)
    - ~~[Notes 10/16](10-16)~~ Not Available
    - [Notes 10/18](10-18n) Semaphores
    - [Notes 10/20](10-20n) Semaphore CPP implementation
@@ -21,11 +21,11 @@ Notes:
    - [5.5 Semaphors](5-5)
    - HW Notes:
    - [HW6 Notes](hw6)
-9. [Main Memory](9-home)
+* [Chapter 9 Main Memory](9-home)
    - [Notes 10/25](10-25n)
    - Chapter Summaries:
-   - 9.1 Background
-   - 9.2 Contiguous Memory Allocation
-   - 9.3 Paging
+   - [9.1 Background](9-1)
+   - [9.2 Contiguous Memory Allocation](9-2)
+   - [9.3 Paging](9-3)
    - 9.4 Structure of the Page Table
    - 9.5 Swapping
