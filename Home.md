@@ -7,6 +7,7 @@ Unfortunately, I have only started with chapter six.
 Each chapter will have a main "overview" page that provides a **brief** summary of _everything_ relevant to the class. (Units not covered in class will be omitted). Under it, you will find the class notes for specific lectures, and below those are the textbook sub-section summaries, which are more detailed than the general overview.
 
 Notes:
+* [Chapter 3 Processes](3-home)
 * [Chapter 4 Threads](4-home)
 * [Chapter 5 Synchronization](5-home)
    - ~~[Notes 10/16](10-16)~~ Not Available
