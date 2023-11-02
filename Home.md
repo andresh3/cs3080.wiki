@@ -8,7 +8,7 @@ Each chapter will have a main "overview" page that provides a **brief** summary 
 
 Notes:
 * [Chapter 4 Threads](4-home)
-* [Chapter 5 Synchronization](5-main)
+* [Chapter 5 Synchronization](5-home)
    - ~~[Notes 10/16](10-16)~~ Not Available
    - [Notes 10/18](10-18n) Semaphores
    - [Notes 10/20](10-20n) Semaphore CPP implementation
