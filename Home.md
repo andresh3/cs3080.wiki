@@ -22,6 +22,7 @@ Notes:
    - [5.5 Semaphors](5-5)
    - HW Notes:
    - [HW6 Notes](hw6)
+* [Chapter 6 CPU Scheduler](6-home)
 * [Chapter 9 Main Memory](9-home)
    - [Notes 10/25](10-25n)
    - Chapter Summaries:
