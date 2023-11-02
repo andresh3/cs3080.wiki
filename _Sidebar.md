@@ -4,4 +4,5 @@ Chapters:
 * 3 [Processes](3-home)
 * 4 [Threads](4-home)
 * 5 [Synchronization](5-home)
+* 6 [Process Scheduling](6-home)
 * 9 [Main Memory](9-home)
